@@ -367,3 +367,15 @@ export const navLinks = [
   { href: '/about#alumni', label: 'Alumni' },
   { href: '/contact', label: 'Contact' },
 ];
+
+// Club newsletters — PDFs live in public/newsletters/. Newest first.
+export const newsletters = [
+  {
+    title: 'Club Newsletter — December 2026',
+    date: '2026-12-20T12:00:00+13:00',
+    excerpt:
+      'Kia ora and welcome to the 2026/27 season: Marlborough Champs results, coach reports from the club and colleges, and what’s next at the Canterbury Champs in Twizel.',
+    pdf: '/newsletters/wrc-newsletter-dec-2026.pdf',
+    cover: '/newsletters/wrc-newsletter-dec-2026-cover.jpg',
+  },
+];
