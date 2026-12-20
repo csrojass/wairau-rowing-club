@@ -3,10 +3,11 @@ import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
 import { fetchNews } from '../lib/news.js';
 import { fetchAnnouncements } from '../lib/sanity.js';
-import { newsletters } from '../data/site.js';
+import { newsletters, hiddenAnnouncementSlugs } from '../data/site.js';
 
 const { stories, source } = await fetchNews();
-const { stories: clubNotices, source: clubSource } = await fetchAnnouncements({ limit: 6 });
+const { stories: allNotices, source: clubSource } = await fetchAnnouncements({ limit: 8 });
+const clubNotices = allNotices.filter((a) => !hiddenAnnouncementSlugs.includes(a.slug)).slice(0, 6);
 
 const latestNewsletter = newsletters[0];
 

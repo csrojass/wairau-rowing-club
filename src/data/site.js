@@ -379,3 +379,7 @@ export const newsletters = [
     cover: '/newsletters/wrc-newsletter-dec-2026-cover.jpg',
   },
 ];
+
+// Club notices to keep off the home page and News lists (their pages stay live).
+// opening-day-2026: replaced by the December 2026 newsletter, at Kate's request.
+export const hiddenAnnouncementSlugs = ['opening-day-2026'];
